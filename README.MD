@@ -74,3 +74,4 @@ employee table
 |5     |'Adam'          |'Jones'        |55050.50  |
 
 #### Problem 2: Query the employee table for all records with a salary greater than $75,000
+SELECT * FROM employee WHERE salary < 75000.00;
